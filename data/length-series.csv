@@ -1,57 +1,58 @@
-experiment,passage,translation,words,start_word,ai_prob,predicted_class,scan_url
-translation,Euclid XI.8,joyce,300,1,0.4227,human,https://gptzero.me/share/s/9c53c0e5-39ce-494f-a39f-5ad6d3dd5dc6
-translation,Euclid XI.8,joyce,500,1,0.0486,human,https://gptzero.me/share/s/5901d740-6728-4f7a-b719-f0c58bfe85fa
-translation,Euclid XI.8,heath,300,1,0.2698,human,https://gptzero.me/share/s/612b7132-39a4-4467-9aa6-a0643bd3343a
-translation,Euclid XI.8,heath,500,1,0.0523,human,https://gptzero.me/share/s/18bf7fc3-d200-4726-90ee-0eda8a5d9a2f
-translation,Euclid XI.11,joyce,300,1,0.0087,human,https://gptzero.me/share/s/9271df4f-924f-4833-a079-897e74294255
-translation,Euclid XI.11,joyce,500,1,0.0005,human,https://gptzero.me/share/s/36b49025-e216-487f-b8a2-e9dbd5a9bb81
-translation,Euclid XI.11,heath,300,1,0.0026,human,https://gptzero.me/share/s/e0c2517b-1c8f-49bf-b68a-35c55c291336
-translation,Euclid XI.22,joyce,300,1,0.6497,ai,https://gptzero.me/share/s/c7c29531-9bbe-46aa-b093-014bc1011309
-translation,Euclid XI.22,joyce,500,1,0.1505,human,https://gptzero.me/share/s/4e3e6fe8-02dc-4ebf-b51a-dfb589c2addc
-translation,Euclid XI.22,heath,300,1,0.0745,human,https://gptzero.me/share/s/52ce65a0-2332-4fb3-9268-a8ea5b38e8e1
-translation,Euclid XI.23,joyce,300,1,0.3142,human,https://gptzero.me/share/s/45e29faf-afb4-450c-9f57-b2c507b1dc2b
-translation,Euclid XI.23,joyce,500,1,0.4859,human,https://gptzero.me/share/s/0fcae7d2-62d4-4e77-ab77-a95d405cc140
-translation,Euclid XI.23,joyce,750,1,1,ai,https://gptzero.me/share/s/f3edfa30-b8bd-4487-9849-a6f1294db0cb
-translation,Euclid XI.23,joyce,1000,1,0.2164,human,https://gptzero.me/share/s/118c7130-0dc6-4aea-92a8-6680f265511f
-translation,Euclid XI.23,heath,300,1,0.0336,human,https://gptzero.me/share/s/b55177c3-5b68-4c9c-b6d9-79503ca4458e
-translation,Euclid XI.23,heath,500,1,0.1518,human,https://gptzero.me/share/s/b046bac6-c414-472a-a6aa-417bbeaaa1c6
-translation,Euclid XI.23,heath,750,1,0.1679,human,https://gptzero.me/share/s/a9b44dd9-a7a0-42e6-8743-4c56e929c57e
-translation,Euclid XI.23,heath,1000,1,0.101,human,https://gptzero.me/share/s/1fa08604-a268-4b68-8a22-474b22e9b439
-translation,Euclid XI.26,joyce,300,1,0.0664,human,https://gptzero.me/share/s/a82f10cf-285b-4e44-9942-d35f96aff329
-translation,Euclid XI.26,heath,300,1,0.0066,human,https://gptzero.me/share/s/5998d71d-47b1-4927-bca9-d51841198a0c
-translation,Euclid XI.31,joyce,300,1,0.0222,human,https://gptzero.me/share/s/660a6a45-e5c2-4ff1-922e-5b82c3620f85
-translation,Euclid XI.31,joyce,500,1,0.026,human,https://gptzero.me/share/s/7f24c37b-bb3a-42c8-9138-0053803f4958
-translation,Euclid XI.31,joyce,750,1,0.0123,human,https://gptzero.me/share/s/bb86735c-4d3e-4d8e-b2e3-ce0d2ce9bdc7
-translation,Euclid XI.31,heath,300,1,0.0563,human,https://gptzero.me/share/s/d9ed3aa0-36fb-4cf8-8dfd-3e43fb991309
-translation,Euclid XI.31,heath,500,1,0.0154,human,https://gptzero.me/share/s/ebeda656-3292-46e5-a817-472b598c3578
-translation,Euclid XI.31,heath,750,1,0.0172,human,https://gptzero.me/share/s/ee8f5cf0-c312-44a9-9ba4-726132e1ea5f
-translation,Euclid XI.33,joyce,300,1,1,ai,https://gptzero.me/share/s/fa87e42f-b1cd-4ce5-ada9-f8546b6cfb96
-translation,Euclid XI.33,joyce,500,1,0.3383,human,https://gptzero.me/share/s/7b534767-f192-4790-9792-7cd4d675e26b
-translation,Euclid XI.33,heath,300,1,0.0079,human,https://gptzero.me/share/s/0afbfe93-a6e9-4c4b-b009-70eaca5bbfdf
-translation,Euclid XI.38,joyce,300,1,0.0133,human,https://gptzero.me/share/s/f52ebf4e-5f6d-4358-a853-27013ffad5c7
-translation,Euclid XI.38,heath,300,1,0.024,human,https://gptzero.me/share/s/80b30933-e948-4d88-b675-92f965621572
-translation,Euclid XI.8,joyce,340,1,0.1887,human,https://gptzero.me/share/s/2d1e84eb-5130-4b18-a757-4c417f6f13ab
-translation,Euclid XI.8,heath,340,1,0.3844,human,https://gptzero.me/share/s/125735c7-6ed5-4c31-b879-b02368ca839a
-translation,Euclid XI.11,joyce,340,1,0.0261,human,https://gptzero.me/share/s/7e31a0e5-a58b-417d-a98a-9a2a8159d39e
-translation,Euclid XI.11,heath,340,1,0.0013,human,https://gptzero.me/share/s/1cdb62ab-bbed-4cfc-9402-28afc0064ca6
-translation,Euclid XI.22,joyce,340,1,0.1813,human,https://gptzero.me/share/s/8c3d69bb-cfc9-4188-b717-46750ff56afa
-translation,Euclid XI.22,heath,340,1,0.2532,human,https://gptzero.me/share/s/4f4c2e29-75b1-4a67-89de-c31482cf9445
-translation,Euclid XI.23,joyce,340,1,1,ai,https://gptzero.me/share/s/222f86ba-6bca-4ede-b78c-e8aab1d464fd
-translation,Euclid XI.23,heath,340,1,0.0445,human,https://gptzero.me/share/s/ec040742-1aab-4edf-b201-083d66d9c252
-translation,Euclid XI.26,joyce,340,1,0.1849,human,https://gptzero.me/share/s/9ed6c6b8-3b2f-47c8-8490-23b95d176672
-translation,Euclid XI.26,heath,340,1,0.0187,human,https://gptzero.me/share/s/c087f409-82ce-4cec-bc56-ad351d40f93b
-translation,Euclid XI.31,joyce,340,1,0.0841,human,https://gptzero.me/share/s/1be383e9-db38-40ba-8f29-1a19a4660ca4
-translation,Euclid XI.31,heath,340,1,0.0314,human,https://gptzero.me/share/s/5c3fb45b-9487-4ac2-b3e7-4faafdeb2e9d
-translation,Euclid XI.33,joyce,340,1,1,ai,https://gptzero.me/share/s/1d515a58-4486-4335-be91-29ee761ae753
-translation,Euclid XI.33,heath,340,1,0.0244,human,https://gptzero.me/share/s/decf7d2b-096e-4d93-b31d-78aaa091b9df
-translation,Euclid XI.38,joyce,340,1,0.0131,human,https://gptzero.me/share/s/cfaccad6-abca-4d39-b6f1-4e879b3c46ed
-translation,Euclid XI.38,heath,340,1,0.0109,human,https://gptzero.me/share/s/19f99255-a4c9-4762-a008-8bd656e1d012
-length,Algebra (Boyden 1895),boyden,300,1111,1,ai,https://gptzero.me/share/s/f1588f00-4c6d-4989-9c4b-222a7fb6f5cd
-length,Algebra (Boyden 1895),boyden,340,1111,1,ai,https://gptzero.me/share/s/9f6301a6-4d7a-46ae-be26-0bc627556c0f
-length,Algebra (Boyden 1895),boyden,500,1111,0.241,human,https://gptzero.me/share/s/7bf122be-cc9b-4423-b264-77e03d5d4f02
-length,Algebra (Boyden 1895),boyden,750,1111,0.0731,human,https://gptzero.me/share/s/f562d8ba-6375-4f79-8e29-3c56c3912c2d
-length,Algebra (Boyden 1895),boyden,1000,1111,0.1695,human,https://gptzero.me/share/s/a8252a6c-229c-45a9-b6ba-3ef3313da28e
-length,Algebra (Boyden 1895),boyden,300,1753,0.0442,human,https://gptzero.me/share/s/e77967e5-141f-4cce-9fca-ee08852d0037
-length,Algebra (Boyden 1895),boyden,500,1753,0.4698,ai,https://gptzero.me/share/s/85efa5ce-21cf-4210-a51e-cd0be1491928
-length,Algebra (Boyden 1895),boyden,750,1753,0.0871,human,https://gptzero.me/share/s/1041b4db-cce9-4fe4-be64-3d7372235564
-length,Algebra (Boyden 1895),boyden,1000,1753,0.031,human,https://gptzero.me/share/s/46a6572e-dee7-4652-a102-d66dcc7eb976
+experiment,passage,translation,words,start_word,ai_prob,predicted_class,scan_url,api_ai_prob,api_predicted_class,api_status
+length,Algebra (Boyden 1895),boyden,300,1111,1,ai,https://gptzero.me/share/s/f1588f00-4c6d-4989-9c4b-222a7fb6f5cd,1,ai,200
+length,Algebra (Boyden 1895),boyden,340,1111,1,ai,https://gptzero.me/share/s/9f6301a6-4d7a-46ae-be26-0bc627556c0f,1,ai,200
+length,Algebra (Boyden 1895),boyden,500,1111,0.241,human,https://gptzero.me/share/s/7bf122be-cc9b-4423-b264-77e03d5d4f02,0.243337467130747,human,200
+length,Algebra (Boyden 1895),boyden,750,1111,0.0731,human,https://gptzero.me/share/s/f562d8ba-6375-4f79-8e29-3c56c3912c2d,0.073146974766738,human,200
+length,Algebra (Boyden 1895),boyden,1000,1111,0.1695,human,https://gptzero.me/share/s/a8252a6c-229c-45a9-b6ba-3ef3313da28e,0.16952505038305016,human,200
+length,Algebra (Boyden 1895),boyden,300,1753,0.0442,human,https://gptzero.me/share/s/e77967e5-141f-4cce-9fca-ee08852d0037,0.04424820946089871,human,200
+length,Algebra (Boyden 1895),boyden,370,1753,0.8827,ai,https://gptzero.me/share/s/751efe2f-0889-4af6-9a78-54d2566c63fb,0.8826652732025387,ai,200
+length,Algebra (Boyden 1895),boyden,500,1753,0.4698,ai,https://gptzero.me/share/s/85efa5ce-21cf-4210-a51e-cd0be1491928,0.4697826789337484,ai,200
+length,Algebra (Boyden 1895),boyden,750,1753,0.0871,human,https://gptzero.me/share/s/1041b4db-cce9-4fe4-be64-3d7372235564,0.08709255948929102,human,200
+length,Algebra (Boyden 1895),boyden,1000,1753,0.031,human,https://gptzero.me/share/s/46a6572e-dee7-4652-a102-d66dcc7eb976,0.030973535697537392,human,200
+translation,Euclid XI.11,heath,300,1,0.0026,human,https://gptzero.me/share/s/e0c2517b-1c8f-49bf-b68a-35c55c291336,0.002612703340594451,human,200
+translation,Euclid XI.11,heath,340,1,0.0013,human,https://gptzero.me/share/s/1cdb62ab-bbed-4cfc-9402-28afc0064ca6,0.0012850251034233916,human,200
+translation,Euclid XI.11,joyce,300,1,0.0087,human,https://gptzero.me/share/s/9271df4f-924f-4833-a079-897e74294255,0.008582239558190699,human,200
+translation,Euclid XI.11,joyce,340,1,0.0261,human,https://gptzero.me/share/s/7e31a0e5-a58b-417d-a98a-9a2a8159d39e,0.02607048906874802,human,200
+translation,Euclid XI.11,joyce,500,1,0.0005,human,https://gptzero.me/share/s/36b49025-e216-487f-b8a2-e9dbd5a9bb81,0.0004970706525921441,human,200
+translation,Euclid XI.22,heath,300,1,0.0745,human,https://gptzero.me/share/s/52ce65a0-2332-4fb3-9268-a8ea5b38e8e1,0.07953659950246328,human,200
+translation,Euclid XI.22,heath,340,1,0.2532,human,https://gptzero.me/share/s/4f4c2e29-75b1-4a67-89de-c31482cf9445,0.24591206683910377,human,200
+translation,Euclid XI.22,joyce,300,1,0.6497,ai,https://gptzero.me/share/s/c7c29531-9bbe-46aa-b093-014bc1011309,0.6497058306383928,ai,200
+translation,Euclid XI.22,joyce,340,1,0.1813,human,https://gptzero.me/share/s/8c3d69bb-cfc9-4188-b717-46750ff56afa,0.181346168713038,human,200
+translation,Euclid XI.22,joyce,500,1,0.1505,human,https://gptzero.me/share/s/4e3e6fe8-02dc-4ebf-b51a-dfb589c2addc,0.15047249583547426,human,200
+translation,Euclid XI.23,heath,300,1,0.0336,human,https://gptzero.me/share/s/b55177c3-5b68-4c9c-b6d9-79503ca4458e,0.03360765048401246,human,200
+translation,Euclid XI.23,heath,340,1,0.0445,human,https://gptzero.me/share/s/ec040742-1aab-4edf-b201-083d66d9c252,0.04177670649033891,human,200
+translation,Euclid XI.23,heath,500,1,0.1518,human,https://gptzero.me/share/s/b046bac6-c414-472a-a6aa-417bbeaaa1c6,0.15713770454686343,human,200
+translation,Euclid XI.23,heath,750,1,0.1679,human,https://gptzero.me/share/s/a9b44dd9-a7a0-42e6-8743-4c56e929c57e,0.1679207143625586,human,200
+translation,Euclid XI.23,heath,1000,1,0.101,human,https://gptzero.me/share/s/1fa08604-a268-4b68-8a22-474b22e9b439,0.10104975971776425,human,200
+translation,Euclid XI.23,joyce,300,1,0.3142,human,https://gptzero.me/share/s/45e29faf-afb4-450c-9f57-b2c507b1dc2b,0.33689198733432935,human,200
+translation,Euclid XI.23,joyce,340,1,1,ai,https://gptzero.me/share/s/222f86ba-6bca-4ede-b78c-e8aab1d464fd,1,ai,200
+translation,Euclid XI.23,joyce,500,1,0.4859,human,https://gptzero.me/share/s/0fcae7d2-62d4-4e77-ab77-a95d405cc140,0.48589135622178753,human,200
+translation,Euclid XI.23,joyce,750,1,1,ai,https://gptzero.me/share/s/f3edfa30-b8bd-4487-9849-a6f1294db0cb,1,ai,200
+translation,Euclid XI.23,joyce,1000,1,0.2164,human,https://gptzero.me/share/s/118c7130-0dc6-4aea-92a8-6680f265511f,0.21640088830657558,human,200
+translation,Euclid XI.26,heath,300,1,0.0066,human,https://gptzero.me/share/s/5998d71d-47b1-4927-bca9-d51841198a0c,0.006644800495460213,human,200
+translation,Euclid XI.26,heath,340,1,0.0187,human,https://gptzero.me/share/s/c087f409-82ce-4cec-bc56-ad351d40f93b,0.018717487535113788,human,200
+translation,Euclid XI.26,joyce,300,1,0.0664,human,https://gptzero.me/share/s/a82f10cf-285b-4e44-9942-d35f96aff329,0.06636148798079997,human,200
+translation,Euclid XI.26,joyce,340,1,0.1849,human,https://gptzero.me/share/s/9ed6c6b8-3b2f-47c8-8490-23b95d176672,0.18485171254634708,human,200
+translation,Euclid XI.31,heath,300,1,0.0563,human,https://gptzero.me/share/s/d9ed3aa0-36fb-4cf8-8dfd-3e43fb991309,0.05859164446384079,human,200
+translation,Euclid XI.31,heath,340,1,0.0314,human,https://gptzero.me/share/s/5c3fb45b-9487-4ac2-b3e7-4faafdeb2e9d,0.03135290372976414,human,200
+translation,Euclid XI.31,heath,500,1,0.0154,human,https://gptzero.me/share/s/ebeda656-3292-46e5-a817-472b598c3578,0.015411238255432358,human,200
+translation,Euclid XI.31,heath,750,1,0.0172,human,https://gptzero.me/share/s/ee8f5cf0-c312-44a9-9ba4-726132e1ea5f,0.017203663097263934,human,200
+translation,Euclid XI.31,joyce,300,1,0.0222,human,https://gptzero.me/share/s/660a6a45-e5c2-4ff1-922e-5b82c3620f85,0.022244764366426414,human,200
+translation,Euclid XI.31,joyce,340,1,0.0841,human,https://gptzero.me/share/s/1be383e9-db38-40ba-8f29-1a19a4660ca4,0.08408663674160206,human,200
+translation,Euclid XI.31,joyce,500,1,0.026,human,https://gptzero.me/share/s/7f24c37b-bb3a-42c8-9138-0053803f4958,0.025963940718205764,human,200
+translation,Euclid XI.31,joyce,750,1,0.0123,human,https://gptzero.me/share/s/bb86735c-4d3e-4d8e-b2e3-ce0d2ce9bdc7,0.012331589627530951,human,200
+translation,Euclid XI.33,heath,300,1,0.0079,human,https://gptzero.me/share/s/0afbfe93-a6e9-4c4b-b009-70eaca5bbfdf,0.007859872740843507,human,200
+translation,Euclid XI.33,heath,340,1,0.0244,human,https://gptzero.me/share/s/decf7d2b-096e-4d93-b31d-78aaa091b9df,0.024376694227549584,human,200
+translation,Euclid XI.33,joyce,300,1,1,ai,https://gptzero.me/share/s/fa87e42f-b1cd-4ce5-ada9-f8546b6cfb96,1,ai,200
+translation,Euclid XI.33,joyce,340,1,1,ai,https://gptzero.me/share/s/1d515a58-4486-4335-be91-29ee761ae753,1,ai,200
+translation,Euclid XI.33,joyce,500,1,0.3383,human,https://gptzero.me/share/s/7b534767-f192-4790-9792-7cd4d675e26b,0.31928268083028416,human,200
+translation,Euclid XI.38,heath,300,1,0.024,human,https://gptzero.me/share/s/80b30933-e948-4d88-b675-92f965621572,0.023963675585691374,human,200
+translation,Euclid XI.38,heath,340,1,0.0109,human,https://gptzero.me/share/s/19f99255-a4c9-4762-a008-8bd656e1d012,0.010908401543665633,human,200
+translation,Euclid XI.38,joyce,300,1,0.0133,human,https://gptzero.me/share/s/f52ebf4e-5f6d-4358-a853-27013ffad5c7,0.014289803133189956,human,200
+translation,Euclid XI.38,joyce,340,1,0.0131,human,https://gptzero.me/share/s/cfaccad6-abca-4d39-b6f1-4e879b3c46ed,0.013065396850008525,human,200
+translation,Euclid XI.8,heath,300,1,0.2698,human,https://gptzero.me/share/s/612b7132-39a4-4467-9aa6-a0643bd3343a,0.2698202266988189,human,200
+translation,Euclid XI.8,heath,340,1,0.3844,human,https://gptzero.me/share/s/125735c7-6ed5-4c31-b879-b02368ca839a,0.3843509850319059,human,200
+translation,Euclid XI.8,heath,500,1,0.0523,human,https://gptzero.me/share/s/18bf7fc3-d200-4726-90ee-0eda8a5d9a2f,0.05227548755960313,human,200
+translation,Euclid XI.8,joyce,300,1,0.4227,human,https://gptzero.me/share/s/9c53c0e5-39ce-494f-a39f-5ad6d3dd5dc6,0.4163771323355126,human,200
+translation,Euclid XI.8,joyce,340,1,0.1887,human,https://gptzero.me/share/s/2d1e84eb-5130-4b18-a757-4c417f6f13ab,0.18871682358826675,human,200
+translation,Euclid XI.8,joyce,500,1,0.0486,human,https://gptzero.me/share/s/5901d740-6728-4f7a-b719-f0c58bfe85fa,0.048594385399981774,human,200

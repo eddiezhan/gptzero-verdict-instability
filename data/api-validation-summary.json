@@ -1,0 +1,19 @@
+{
+ "validated_at": "2026-12-13",
+ "api_endpoint": "POST https://api.gptzero.me/v2/predict/text",
+ "model_version": [
+  "2026-11-04-base"
+ ],
+ "neat_version": [
+  "5.0b"
+ ],
+ "unique_texts": 67,
+ "class_mismatches": 0,
+ "prob_diff_gt_0_01": 2,
+ "prob_diff_gt_0_02": 1,
+ "max_abs_prob_diff": 0.022721049504139723,
+ "mean_abs_prob_diff": 0.0011075710559130122,
+ "api_ai_ge_0_75": 7,
+ "web_ai_ge_0_75": 7,
+ "note": "Same 66 unique windows as the published CSVs, plus the 370-word algebra window at word 1753 used in the false-positive submission."
+}

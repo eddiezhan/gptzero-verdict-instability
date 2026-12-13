@@ -55,17 +55,32 @@ The CSV files in `data/` contain the scan link for every row. The reported field
 
 No API key or private account information is included.
 
+### API re-run (2026-12-13)
+
+Every unique text was also submitted through the official GPTZero API:
+
+```bash
+curl -sS https://api.gptzero.me/v2/predict/text \
+  -H "content-type: application/json" \
+  -H "x-api-key: $GPTZERO_API_KEY" \
+  --data '{"document":"<the exact passage>"}'
+```
+
+The response's `documents[0].completely_generated_prob` and `documents[0].predicted_class` are recorded in the `*_api_ai_prob` / `*_api_class` columns of the two data files. The API reported model `2026-11-04-base` (neat version `5.0b`). Results: 67 unique texts, 0 class mismatches, maximum absolute probability difference 0.0227, mean absolute difference 0.0011. The machine-readable summary is `data/api-validation-summary.json`.
+
+The 370-word algebra row at start word 1753 is the exact passage used in the false-positive submission; it is redundant with the earlier 300/500/750/1000 length series and was added to the CSV in this revision.
+
 ## 5. Which rows matter
 
 - The translation comparison is `data/paired-13.csv`: 13 propositions, 340 words each, two translations.
-- The length comparison is `data/length-series.csv`: 56 windows across the Euclid propositions and the algebra textbook.
+- The length comparison is `data/length-series.csv`: 57 windows across the Euclid propositions and the algebra textbook.
 - `data/pilot-data.csv` is the original 12-row pilot; it is redundant with the two files above and is kept for provenance.
 
 ## 6. Caveats
 
 - The two translations are not sentence-aligned; the first 340 words cover approximately, not exactly, the same span.
 - The Heath text is a digital edition and required the typography cleanup described above.
-- Only one model version (5.0b) was tested, on one day.
+- Only one model version (5.0b) was tested, on one day. The dashboard and API results agreed on all 67 unique texts; the largest probability difference was 0.0227.
 - The paired sample is small: 13 propositions, 2 discordant pairs. Treat the translation result as a case series, not a population estimate.
 
 If you rerun this, record the model version and the exact date alongside each scan link. Detector behaviour can change between versions.
