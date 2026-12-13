@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Same Text, Different Verdicts: GPTZero 5.0's False Positives Depend on Translation and Passage Boundary"
+message: "If you use this report or data, please cite it as below."
+authors:
+  - family-names: Zhan
+    given-names: Eddie
+date-released: 2026-12-13
+url: "https://github.com/eddiezhan/gptzero-verdict-instability"
+license: CC-BY-4.0
+type: report

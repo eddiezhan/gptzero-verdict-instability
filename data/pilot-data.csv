@@ -1,0 +1,13 @@
+experiment,passage,translation,window_words,start_word,ai_prob,predicted_class,scan_url
+translation,Euclid XI.22,Joyce 1997/2002,340,1,0.1813,human,https://gptzero.me/share/s/8c3d69bb-cfc9-4188-b717-46750ff56afa
+translation,Euclid XI.22,Heath 1908,340,1,0.2532,human,https://gptzero.me/share/s/a4cc8369-5a35-4015-bcd7-16301b3f58e9
+translation,Euclid XI.23,Joyce 1997/2002,340,1,1.0000,ai,https://gptzero.me/share/s/222f86ba-6bca-4ede-b78c-e8aab1d464fd
+translation,Euclid XI.23,Heath 1908,340,1,0.0418,human,https://gptzero.me/share/s/5f9c5ec6-86df-4064-928c-4ca615b6e906
+translation,Euclid XI.23,Joyce 1997/2002,750,1,1.0000,ai,https://gptzero.me/share/s/8fd21a99-cfbb-4430-930a-7abfda2919b6
+translation,Euclid XI.23,Heath 1908,750,1,0.1658,human,https://gptzero.me/share/s/ecd4baa8-7123-40f0-848b-81bf4620a3f4
+translation,Euclid XI.33,Joyce 1997/2002,340,1,1.0000,ai,https://gptzero.me/share/s/1d515a58-4486-4335-be91-29ee761ae753
+translation,Euclid XI.33,Heath 1908,340,1,0.0244,human,https://gptzero.me/share/s/79bb4a16-98fe-412c-867f-3044fafbe91f
+length,Algebra word problems,Boyden 1895,340,1111,1.0000,ai,https://gptzero.me/share/s/9f6301a6-4d7a-46ae-be26-0bc627556c0f
+length,Algebra word problems,Boyden 1895,750,1111,0.0731,human,https://gptzero.me/share/s/f562d8ba-6375-4f79-8e29-3c56c3912c2d
+length,Algebra word problems,Boyden 1895,340,1753,0.8827,ai,https://gptzero.me/share/s/751efe2f-0889-4af6-9a78-54d2566c63fb
+length,Algebra word problems,Boyden 1895,750,1753,0.0871,human,https://gptzero.me/share/s/1041b4db-cce9-4fe4-be64-3d7372235564
